@@ -1,43 +1,10 @@
 Date: 
 
-http://codex21262.com:80/get.php?username=0699197115&password=6SUS6BN&type=m3u_plus
-http://codex21262.com:80/get.php?username=1472870781733517&password=7F0A390BF521&type=m3u_plus
-http://codex21262.com:80/get.php?username=16D5A74565BBB&password=2C05C10C858C75C&type=m3u_plus
-http://codex21262.com:80/get.php?username=2518533D731455A&password=HgNb0mY7s6&type=m3u_plus
-http://codex21262.com:80/get.php?username=314588130892143&password=1D7123A5CD82FF8&type=m3u_plus
-http://codex21262.com:80/get.php?username=4356LXX&password=HJSV3BV&type=m3u_plus
-http://codex21262.com:80/get.php?username=47bz8ez&password=ldrg2rk&type=m3u_plus
-http://codex21262.com:80/get.php?username=4X306GP&password=9J2VDMV&type=m3u_plus
-http://codex21262.com:80/get.php?username=603741068011603&password=HBFTT5KE77GG&type=m3u_plus
-http://codex21262.com:80/get.php?username=6NR36X6&password=XMM88CL&type=m3u_plus
-http://codex21262.com:80/get.php?username=7C263784D513&password=CC31CF3802C1&type=m3u_plus
-http://codex21262.com:80/get.php?username=82428Q9&password=C66D8X6&type=m3u_plus
-http://codex21262.com:80/get.php?username=83D9H4L&password=328DKLS&type=m3u_plus
-http://codex21262.com:80/get.php?username=89FP515&password=USLN2CB&type=m3u_plus
-http://codex21262.com:80/get.php?username=9DJLQ6H&password=NC5NT64&type=m3u_plus
-http://codex21262.com:80/get.php?username=A4307af7bde6&password=BY7EGKZ&type=m3u_plus
-http://codex21262.com:80/get.php?username=AG6SG7H&password=ES9RY39&type=m3u_plus
-http://codex21262.com:80/get.php?username=DOUMBIAHAMEDFR&password=ELMPA5E&type=m3u_plus
-http://codex21262.com:80/get.php?username=GA86728&password=GG8GXW8&type=m3u_plus
-http://codex21262.com:80/get.php?username=HJK4RK4&password=P51J92D&type=m3u_plus
-http://codex21262.com:80/get.php?username=Helga2026&password=59T2513&type=m3u_plus
-http://codex21262.com:80/get.php?username=K42RSKC&password=T5ADW4G&type=m3u_plus
-http://codex21262.com:80/get.php?username=MR6ZB74&password=YC2MM3P&type=m3u_plus
-http://codex21262.com:80/get.php?username=MurisKEDK&password=TZ6s6XHPZf&type=m3u_plus
-http://codex21262.com:80/get.php?username=NXZ372Z&password=97XMA4K&type=m3u_plus
-http://codex21262.com:80/get.php?username=TFK2EXW&password=9LKRHNS&type=m3u_plus
-http://codex21262.com:80/get.php?username=UVR43VW&password=CWV3H1R&type=m3u_plus
-http://codex21262.com:80/get.php?username=V1V4N7Q&password=QV527YS&type=m3u_plus
-http://codex21262.com:80/get.php?username=XCPFS34&password=75Q8DFY&type=m3u_plus
-http://codex21262.com:80/get.php?username=XF5DR9NXQ19JNRX&password=nQx91pp8tB&type=m3u_plus
-http://codex21262.com:80/get.php?username=ZBG5A0X&password=86LHXNJ&type=m3u_plus
-http://codex21262.com:80/get.php?username=ZCP6JB9&password=X7WJP4Z&type=m3u_plus
-http://codex21262.com:80/get.php?username=rqz9mg5&password=6wc2k23&type=m3u_plus
-http://codex21262.com:80/get.php?username=sala0610&password=45lkp8r&type=m3u_plus
+http://line.dndnscloud.ru:80/get.php?username=5fe2693955&password=faef16dae700&type=m3u_plus&output=m3u8
 
-http://caxtetv.shop/get.php?username=S3ZL55A&password=78CB59R&type=m3u_plus&output=ts
-http://caxtetv.shop/get.php?username=Wylma10&password=VB44LMA&type=m3u_plus&output=ts
-http://caxtetv.shop/get.php?username=n12mmgd524&password=86602551C48F&type=m3u_plus&output=ts
+http://10.128.112.149.in-addr.arpa:8080/get.php?username=Francisco2749&password=xxMN4ky57T&type=m3u
+
+http://live.premium-ip247.xyz:18800/get.php?username=q7wKfTU2&password=jFt342C&type=m3u
 http://caxtetv.shop/get.php?username=n12mmgd825&password=4B6S725&type=m3u_plus&output=ts
 http://caxtetv.shop/get.php?username=ousmadiat104&password=7D433DC61AC0&type=m3u_plus&output=ts
 
